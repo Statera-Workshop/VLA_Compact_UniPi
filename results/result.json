@@ -1,0 +1,17 @@
+{
+ "name": "rob4_unipi",
+ "group": "P4_ROBOT",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, better than the mean action",
+ "metric": "val action error, 16 steps, normalised (lower is better)",
+ "value": 0.5133,
+ "chance": 0.8008,
+ "first10_loss": 0.51407,
+ "last10_loss": 0.0478,
+ "gpu_h": 0.255,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-30 10:05",
+ "notes": "UniPi (Du et al. 2023): task-conditioned video diffusion plans the future frames, an inverse dynamics model reads the actions from them; open loop, normalised actions; 15.1 M parameters, 20000 steps, batch 32, 41391 train windows, 320 val windows; peak VRAM 5.3 GiB; seed 777"
+}
